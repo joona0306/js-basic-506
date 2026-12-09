@@ -1964,9 +1964,11 @@ button:focus-visible {
   z-index: 999;
   overflow-y: auto;
   overscroll-behavior: contain;
+  /* 나중에 .close에 적용 */
+  display: none;
 }
 .modal.close {
-  display: none;
+  /* display: none; */
 }
 .modal-inner {
   position: absolute;
