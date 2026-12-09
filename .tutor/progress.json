@@ -1,7 +1,7 @@
 {
   "version": 1,
   "started_at": "2026-11-25T09:16:00+09:00",
-  "updated_at": "2026-11-30T10:20:00+09:00",
+  "updated_at": "2026-12-09T02:27:04.761Z",
   "site": {
     "url": "https://korean.visitkorea.or.kr/main/main.do",
     "name": "대한민국 구석구석 (메인 페이지)",
@@ -120,10 +120,10 @@
   },
   "workspace": ".",
   "current": {
-    "unit": "J0",
-    "mission": null,
+    "unit": "J1",
+    "mission": "J1-1",
     "part": 2,
-    "note": "2026-12-09 1부 화면 완성, 2부 JavaScript는 새 세션에서 docs/js-start-prompt.md로 시작"
+    "note": "2026-12-09 2부 시작. J0 확인만 하고 통과. 원본 언어 선택: .language_wrap에 active 토글, 바깥 클릭·포커스 아웃 시 닫힘(common_new.js)"
   },
   "weak": [
     "원본 값 그대로 쓰기 (보이는 차이는 값이 아니라 원인을 찾아 고치기)"
@@ -1337,5 +1337,110 @@
       "what": "P-1 토큰(gray-10/30/60/80, blue-400, space-section, radius-md), P-2 --btn-size, P-4 카드 부품 .card/.card-img/.card-title/.card-date/.card-badge/.card-boxed (축제·이벤트 HTML 클래스 변경). P-3은 7단계 직전. 계획: docs/refactor-plan.md",
       "check": "기준값 83개 비교: 축제·AI·여행 코스·색다른 주제 차이 없음, 이벤트만 카드 모양 적용(의도)"
     }
-  ]
+  ],
+  "part2": {
+    "started_at": "2026-12-09",
+    "plan": "docs/js-plan.md",
+    "units": [
+      {
+        "no": "J0",
+        "title": "J0. JS 연결, 콘솔 (확인만)",
+        "learned": true,
+        "missions": [
+          {
+            "id": "J0-1",
+            "title": "JS 연결 확인",
+            "area": "전체",
+            "criteria": [
+              "index.html에 script defer로 js/script.js·sw*.js 연결됨",
+              "모달 닫기(querySelector·addEventListener·classList.add) 이미 작성"
+            ],
+            "status": "done",
+            "optional": false,
+            "done_at": "2026-12-09",
+            "hints": 0,
+            "attempts": 0,
+            "answer_seen": false,
+            "feedback": [
+              "1부에서 모달·Swiper JS를 이미 써 봐서 확인만 하고 통과 (학생 요청)"
+            ]
+          }
+        ]
+      },
+      {
+        "no": "J1",
+        "title": "J1. 언어 선택 목록 열고 닫기",
+        "learned": false,
+        "missions": [
+          {
+            "id": "J1-1",
+            "title": "언어 버튼을 누르면 목록 열기/닫기",
+            "area": "헤더 유틸 .language-wrap",
+            "criteria": [
+              "버튼 클릭마다 .language-wrap에 is-open이 붙었다 떨어진다",
+              "열리면 목록이 보이고 화살표가 뒤집힌다(CSS 준비됨)"
+            ],
+            "status": "doing",
+            "optional": false,
+            "done_at": null,
+            "hints": 0,
+            "attempts": 0,
+            "answer_seen": false,
+            "feedback": []
+          },
+          {
+            "id": "J1-2",
+            "title": "바깥을 누르면 닫기",
+            "area": "헤더 유틸 .language-wrap",
+            "criteria": [
+              "목록 바깥 클릭 시 is-open이 떨어진다 (원본: document 클릭 + closest(.language_wrap))"
+            ],
+            "status": "todo",
+            "optional": false,
+            "done_at": null,
+            "hints": 0,
+            "attempts": 0,
+            "answer_seen": false,
+            "feedback": []
+          }
+        ]
+      },
+      {
+        "no": "J2",
+        "title": "J2. 하위 메뉴(메가 메뉴) 열고 닫기",
+        "learned": false,
+        "missions": []
+      },
+      {
+        "no": "J3",
+        "title": "J3. 히어로 슬라이드 (Swiper 이벤트·autoplay 제어)",
+        "learned": false,
+        "missions": []
+      },
+      {
+        "no": "J4",
+        "title": "J4. 다른 슬라이드 영역 (숫자·점 개수, 함수)",
+        "learned": false,
+        "missions": []
+      },
+      {
+        "no": "J5",
+        "title": "J5. 홍보 배너를 데이터로 그리기",
+        "learned": false,
+        "missions": []
+      },
+      {
+        "no": "J6",
+        "title": "J6. 모바일 메뉴, 맨 위로 버튼",
+        "learned": false,
+        "missions": []
+      },
+      {
+        "no": "J7",
+        "title": "J7. 마무리 (코드 정리·접근성)",
+        "learned": false,
+        "missions": []
+      }
+    ]
+  }
 }
