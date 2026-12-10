@@ -2,9 +2,10 @@
 
 이 저장소는 **비전공자 웹 수업**의 학습용입니다.
 [대한민국 구석구석](https://korean.visitkorea.or.kr/main/main.do)을 클론코딩하면서 배웁니다.
-가르치는 방식은 uiux-tutor 3.1을 따릅니다 (`/uiux-tutor:tutor`).
+가르치는 방식은 uiux-tutor 3.2를 따릅니다 (`/uiux-tutor:tutor`).
 
 - 무엇을 왜 만드나: `docs/PRD.md`
+- 화면 나누기(사이트맵·메뉴·유저 플로우): `docs/IA.md`
 - 기능 하나하나와 **교재 목차**(지금 몇 장인지): `docs/feature-spec.md`
 - 진도: `.tutor/progress.json` (예전 기록은 `.tutor/progress-old.json`)
 
