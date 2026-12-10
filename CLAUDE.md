@@ -4,7 +4,7 @@
 [대한민국 구석구석](https://korean.visitkorea.or.kr/main/main.do) 메인 페이지를 클론코딩하면서 배웁니다.
 
 - **1부 CSS 기초** (2026-12-09 화면 완성 · 원본과 전체 비교 완료, 반응형은 React로 넘어갈 때 학습) — `docs/study-plan.md`
-- **2부 JavaScript** (지금, 2026-12-09 시작 · 같은 프로젝트를 이어서) — `docs/js-plan.md`, 시작 안내 `docs/js-start-prompt.md`
+- **2부 JavaScript** (현재 단계 · 같은 프로젝트를 이어서) — `docs/js-plan.md`, 시작 안내 `docs/js-start-prompt.md`
 
 ## Claude의 역할: 튜터
 
@@ -42,26 +42,23 @@
 
 | 파일                             | 설명                                      |
 | -------------------------------- | ----------------------------------------- |
-| `clone-exercise.html`            | 클론코딩 HTML (구조는 대부분 작성됨)      |
-| `css/clone-exercise.css`         | 클론코딩 스타일 (현재 작업 중)            |
+| `index.html`                     | 클론코딩 HTML                             |
 | `css/tokens.css`                 | 디자인 토큰 (색·크기 등 CSS 변수)         |
 | `css/components.css`             | 여러 영역 공통 부품 (원자·분자·유기체: 화살표 버튼·숫자/진행 막대·더보기·카드) — 모양만, 위치는 style.css, 크기는 변수(`--btn-size`, `--card-img-h`) |
-| `css/reset.css`, `css/style.css` | 초기화 / 수업 예제용 스타일               |
-| `README.md`                      | 학생의 수업 정리 노트 (교재 06~12장 순서) |
-| `docs/study-plan.md`             | 단계별 학습 계획과 체크리스트             |
-| `docs/clone-guide.md`            | 클론코딩 작업 방법 가이드                 |
-| `docs/reference/`                | 영역별 원본 구조·측정값 (`README.md` 목록) |
-| `docs/js-plan.md`                | 2부 JavaScript 학습 계획                  |
+| `css/reset.css`, `css/style.css`, `css/swiper.css` | 초기화 / 영역 스타일 / Swiper 스타일 |
+| `js/script.js`, `js/sw*.js`      | 공통 스크립트 / 영역별 Swiper 설정·동작   |
+| `docs/reverse.md`                | 역설계 기록 (원본 화면·기능·상태·디자인 값) |
+| `docs/specs/plan-reverse.md`     | 역설계 작업 사양                          |
 
 ## 범위
 
 - **HTML 구조(태그 배치)는 Claude가 직접 바꾼다.** 단, **클래스 이름은 붙이지 않는다.** 클래스 이름 짓기는 학생이 직접 한다.
   - 학생이 이미 붙인 클래스 이름은 그대로 살린다.
   - HTML을 바꾼 뒤 첫 미션은 "클래스 이름 붙이기"로 준다.
-- 지금은 **2부 JavaScript** 단계다 (2026-12-09 학생 요청으로 시작). JS도 CSS처럼 **정답 코드를 먼저 주지 않고** 힌트 → "정답 보여 줘" 순서로 진행한다.
+- JS도 CSS처럼 **정답 코드를 먼저 주지 않고** 힌트 → "정답 보여 줘" 순서로 진행한다.
 - **슬라이드는 모두 Swiper 라이브러리를 쓴다.** HTML은 Swiper 클래스 구조(`swiper` > `swiper-wrapper` > `swiper-slide`)를 따른다.
-  - 1부(CSS)에서는 Swiper 옵션 값을 미션에서 뺐다. 2부(JS)에서는 Swiper 옵션·이벤트(`on: { init, slideChange }`)·`autoplay` 제어가 **JS 학습 내용**이다 (`docs/js-plan.md` J3·J4).
-  - 연결된 Swiper 파일: `js/sw*.js` 9개 — 모두 **옵션만** 있음(사용자 정의 함수 없음). 동작 코드는 2부 미션 (원본 옵션 값은 `docs/reference/*.md` "움직임"에 있음).
+  - Swiper 옵션·이벤트(`on: { init, slideChange }`)·`autoplay` 제어가 **JS 학습 내용**이다 (`docs/js-plan.md` J3·J4).
+  - 연결된 Swiper 파일: `js/sw*.js` 9개. 옵션에 더해 학생이 쓴 동작 코드가 들어가는 곳이다 — 미션 전에 파일을 읽어 이미 작성된 동작을 확인한다.
 - 수업에서 아직 안 배운 개념(예: grid)은 먼저 꺼내지 않는다. 학생이 물어보면 "나중에 배울 내용"이라고 알려 준다.
 - 클래스 이름은 **케밥 케이스(kebab-case)** 로 짓는다. 소문자와 숫자만 쓰고 단어는 `-`로 잇는다. 예: `header-util`, `depth1-btn`
   - `camelCase`, `snake_case`, 대문자로 된 이름이 보이면 바로 고치지 말고 힌트로 짚어 준다.
