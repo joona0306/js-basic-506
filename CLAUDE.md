@@ -2,10 +2,10 @@
 
 이 저장소는 **비전공자 웹 수업**의 학습용입니다.
 [대한민국 구석구석](https://korean.visitkorea.or.kr/main/main.do)을 클론코딩하면서 배웁니다.
-가르치는 방식은 uiux-tutor 3.0을 따릅니다 (`/uiux-tutor:tutor`).
+가르치는 방식은 uiux-tutor 3.1을 따릅니다 (`/uiux-tutor:tutor`).
 
 - 무엇을 왜 만드나: `docs/PRD.md`
-- 기능 하나하나와 **교재 목차**(지금 몇 장인지): `docs/기능명세서.md`
+- 기능 하나하나와 **교재 목차**(지금 몇 장인지): `docs/feature-spec.md`
 - 진도: `.tutor/progress.json` (예전 기록은 `.tutor/progress-old.json`)
 
 ## 학생이 요청한 것 (이 프로젝트에서 계속 지킨다)
@@ -18,6 +18,7 @@
   - 잴 수 없으면 값을 적지 않고 "측정 필요"라고 밝힌다.
   - 값마다 출처(원본 측정 / 학생 측정 / 확인 필요)를 붙인다.
   - Computed 값이 소수점이면 원본 CSS의 작성값(%, em, 단위 없는 비율)을 찾아 계산이 맞는지 본 뒤 작성값을 안내한다. 내용으로 정해진 크기는 "내용으로 정해짐"으로 적는다.
+- **JS는 2026-12-11에 처음 시작했다 (그전에는 전혀 모름).** 이미 있는 `js/script.js`·`js/sw*.js`·홍보 배너 정지·재생 코드는 모두 강사가 넣어 두라고 해서 넣은 것이라 배운 것으로 치지 않는다. 파일에 코드가 있다고 학생이 안다고 판단하지 않는다 (12/10 JS를 배운 것으로 잘못 적음). JS 조각은 연결·콘솔·변수처럼 맨 처음부터, 따라 치기를 붙여 준다 (12/11 `querySelector`·이벤트·`classList` 를 한 번에 주고 바로 코드를 쓰게 함).
 - 관련 MDN 문서 링크를 함께 준다 (가능하면 `developer.mozilla.org/ko/...`).
 
 ## 코드 약속
@@ -30,6 +31,7 @@
 - **슬라이드는 모두 Swiper**(`swiper` > `swiper-wrapper` > `swiper-slide`). 영역별 설정은 `js/sw*.js` — 조각을 주기 전에 그 파일을 읽어 이미 쓴 동작을 확인한다.
 - position 설명에 "떠 있다"·"이동" 대신 "문서 흐름에서 제외", "기준점에서 ~만큼 떨어진 곳에 배치"처럼 쓴다.
 - 아직 안 배운 개념(예: grid)은 먼저 꺼내지 않는다.
+- `DESIGN.md` 검사는 `npx -p @google/design.md designmd lint DESIGN.md` 로 돌린다 (튜터 3.1.5 표기). `npx @google/design.md lint` 처럼 쓰면 실행 이름 `design.md` 가 불려, Windows에서 검사 대신 `.bin/design.md` 스크립트가 편집기로 열린다 (12/10 네 번 열림).
 - 커밋 메시지는 학생 스타일을 따른다. 예: `feat: 언어 선택 열고 닫기`, `docs: …`
 
 ## 원본 자료
@@ -42,7 +44,7 @@
 | 파일 | 설명 |
 |---|---|
 | `index.html` | 메인 화면 |
-| `css/tokens.css` | 디자인 토큰 (`docs/디자인-시스템.md`) |
+| `css/tokens.css` | 디자인 토큰 (값과 쓰임은 `DESIGN.md`) |
 | `css/components.css` | 공통 부품 (화살표 버튼·숫자/진행 막대·더보기·카드) — 모양만, 위치는 `style.css` |
 | `css/reset.css`, `css/style.css`, `css/swiper.css` | 초기화 / 영역 스타일 / Swiper 덮어쓰기 |
 | `js/script.js`, `js/sw*.js` | 공통 스크립트 / 영역별 Swiper 설정·동작 |
