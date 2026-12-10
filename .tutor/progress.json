@@ -1,7 +1,7 @@
 {
   "version": 2,
   "started_at": "2026-11-25T09:16:00+09:00",
-  "updated_at": "2026-12-10T03:16:51.312Z",
+  "updated_at": "2026-12-10T03:22:06.227Z",
   "plan": {
     "goal": "대한민국 구석구석 메인 페이지 클론코딩으로 HTML·CSS·JS 익히기",
     "kind": "goal",
@@ -49,7 +49,7 @@
       "stage": "1 기획",
       "step": "plan-scope",
       "artifacts": {
-        "prd": null,
+        "prd": "docs/prd.md",
         "adr": [],
         "reverse": "docs/reverse.md",
         "data_model": null,
