@@ -1,3 +1,9 @@
 # js-basic
 
-- `.tutor/` 폴더는 uiux-tutor 진도 기록이에요. 처음부터 직접 해 보려면 `.tutor/` 폴더를 지운 뒤 Claude Code에서 `/uiux-tutor:tutor 시작`을 입력하세요.
+대한민국 구석구석 메인 화면을 클론코딩하며 JavaScript를 배우는 공부용 저장소예요. 원본 사진·아이콘은 공부용으로만 써요.
+
+- 무엇을 만드나: [`docs/PRD.md`](docs/PRD.md)
+- 기능과 교재 목차: [`docs/기능명세서.md`](docs/기능명세서.md)
+- 디자인 토큰: [`docs/디자인-시스템.md`](docs/디자인-시스템.md)
+- 화면 보기: VS Code Live Server로 `index.html` 열기 (파일을 더블클릭하면 `fetch` 가 안 돼요)
+- `.tutor/` 폴더는 uiux-tutor 진도 기록이에요. Claude Code에서 `/uiux-tutor:tutor 상태`로 지금 위치를 볼 수 있어요.
