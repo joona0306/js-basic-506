@@ -1,7 +1,7 @@
 {
   "version": 2,
   "started_at": "2026-11-25T09:16:00+09:00",
-  "updated_at": "2026-12-10T02:50:04.412Z",
+  "updated_at": "2026-12-10T03:16:51.312Z",
   "plan": {
     "goal": "대한민국 구석구석 메인 페이지 클론코딩으로 HTML·CSS·JS 익히기",
     "kind": "goal",
@@ -304,8 +304,10 @@
           "spec_checked": false,
           "hints": 0,
           "attempts": 0,
-          "answer_seen": false,
-          "feedback": [],
+          "answer_seen": true,
+          "feedback": [
+            "2026-12-10 학습자 요청(그냥 써 줘)으로 튜터가 사양 docs/specs/plan-scope.md 작성 — 답 본 것으로 기록"
+          ],
           "ai_log": "",
           "criteria": [
             "1쪽에 6칸(문제, 사용자, 목표 숫자, 핵심 흐름, 안 할 것, 시간 한도)",
