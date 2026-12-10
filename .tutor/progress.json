@@ -1,15 +1,20 @@
 {
   "version": 2,
   "started_at": "2026-11-25T09:16:00+09:00",
-  "updated_at": "2026-12-10T03:22:06.227Z",
+  "updated_at": "2026-12-10T03:54:09.255Z",
   "plan": {
     "goal": "대한민국 구석구석 메인 페이지 클론코딩으로 HTML·CSS·JS 익히기",
     "kind": "goal",
-    "answers": {},
+    "answers": {
+      "time": "하루 4시간",
+      "deadline": "2~3주 (2026-12-10 기준)",
+      "next": "React · Next.js · 반응형 · Tailwind CSS",
+      "career": "UIUX"
+    },
     "recommended": [],
     "diagnosis": "flex·position·CSS 변수·transition 맛보기 사용, flex-wrap·@media·clamp·@keyframes 없음 → W11 시작 (학생 계획 4단계와 맞춤)",
     "made_at": "2026-12-10",
-    "note": "계획 승인 2026-12-10: plan-adr·content-filter(작은 선택) 빼고, content-report 항소는 건너뛸 수 있음"
+    "note": "계획 바꾸기 2026-12-10: UIUX 중심·2주(하루 4시간). 서버·DB·로그인·운영 건너뜀, JS 기초 J1~J7을 구현 단계에 넣음(J6 뺌, J3·J4 줄임). 다음 과정: React·Next.js·반응형·Tailwind · 학습자: 여유가 생기면 뺀 것(J3·J4 나머지 영역, J6, 사용성 테스트 늘리기)을 다시 요청하기로 함 · 2026-12-10 학습자 요청: 1주차에도 JS를 매일 함 — 하루 기획·디자인 2시간 + JS 2시간, J1·J2·J3·J4를 1주차로 당김"
   },
   "foundations": {
     "checked": [
@@ -23,7 +28,8 @@
     "weak": [
       "원본 값 그대로 쓰기 (보이는 차이는 값이 아니라 원인을 찾아 고치기)",
       "사양 하지 말 것 — 되돌릴 수 없는 동작 앞에서 멈추는 조건",
-      "서버가 최종 판정 — 같은 사람의 중복 반응은 서버 고유 제약으로 막기(화면 연타 막기와 다름)"
+      "서버가 최종 판정 — 같은 사람의 중복 반응은 서버 고유 제약으로 막기(화면 연타 막기와 다름)",
+      "AI 사용 기록 셋째 칸(한 줄씩 설명할 수 있나)을 직접 답하기"
     ]
   },
   "current": 0,
@@ -47,7 +53,7 @@
         ]
       },
       "stage": "1 기획",
-      "step": "plan-scope",
+      "step": "plan-data",
       "artifacts": {
         "prd": "docs/prd.md",
         "adr": [],
@@ -223,38 +229,48 @@
           },
           {
             "area": "축제·공연·행사",
-            "layout": "확인 전 (원본 .ongoing_event)",
+            "layout": "HTML·CSS 완성 (study-plan 2026-12-09) (원본 .ongoing_event)",
             "moving": "Swiper",
-            "status": "안 함",
-            "gaps": []
+            "status": "덜 됨",
+            "gaps": [
+              "JS 동작(2부)"
+            ]
           },
           {
             "area": "이벤트",
-            "layout": "확인 전 (원본 .main_event)",
+            "layout": "HTML·CSS 완성 (study-plan 2026-12-09) (원본 .main_event)",
             "moving": "Swiper",
-            "status": "안 함",
-            "gaps": []
+            "status": "덜 됨",
+            "gaps": [
+              "JS 동작(2부)"
+            ]
           },
           {
             "area": "홍보 배너 2",
-            "layout": "확인 전 (원본 .promo_banner)",
+            "layout": "HTML·CSS 완성 (study-plan 2026-12-09) (원본 .promo_banner)",
             "moving": "",
-            "status": "안 함",
-            "gaps": []
+            "status": "덜 됨",
+            "gaps": [
+              "JS 동작(2부)"
+            ]
           },
           {
             "area": "여행 소식",
-            "layout": "확인 전 (원본 .travel_news)",
+            "layout": "HTML·CSS 완성 (study-plan 2026-12-09) (원본 .travel_news)",
             "moving": "",
-            "status": "안 함",
-            "gaps": []
+            "status": "덜 됨",
+            "gaps": [
+              "JS 동작(2부)"
+            ]
           },
           {
             "area": "푸터",
-            "layout": "확인 전",
+            "layout": "HTML·CSS 완성 (study-plan 2026-12-09)",
             "moving": "",
-            "status": "안 함",
-            "gaps": []
+            "status": "덜 됨",
+            "gaps": [
+              "JS 동작(2부)"
+            ]
           }
         ]
       },
@@ -298,17 +314,20 @@
         {
           "id": "plan-scope",
           "stage": "1 기획",
-          "status": "doing",
+          "status": "done",
           "criteria_count": 7,
           "learned": true,
           "spec_checked": false,
           "hints": 0,
-          "attempts": 0,
+          "attempts": 3,
           "answer_seen": true,
           "feedback": [
-            "2026-12-10 학습자 요청(그냥 써 줘)으로 튜터가 사양 docs/specs/plan-scope.md 작성 — 답 본 것으로 기록"
+            "2026-12-10 학습자 요청(그냥 써 줘)으로 튜터가 사양 docs/specs/plan-scope.md 작성 — 답 본 것으로 기록",
+            "시도 1 (2026-12-10): 6칸·근거 링크·목표 숫자+가드레일·안 할 것 4묶음·2주·도메인 흐름 하는/안 하는 것 ✅. 보완: ① 계획 변경(서버 없음)과 어긋남 — 흐름1 ③ 서버 고유 제약, ⑤·신고 ① 로그인한 사람, 안 할 것에 서버·DB·실제 로그인과 그 한계 없음 ② AI 사용 기록 3칸 없음",
+            "시도 2 (2026-12-10, c611a89·c01b15a): 완료 기준 7줄 모두 ✅ — 가짜 로그인·운영자 모드·localStorage로 맞추고 안 할 것 ⑤에 서버 없음의 한계를 적음. 남은 🔧: AI 사용 기록 셋째 칸이 또 비어 있음(2번째)",
+            "시도 3 (c4e9003): AI 사용 기록 셋째 칸 예 3줄 → 완료. 이해 질문 2개는 답 없음(통과 조건 아님)"
           ],
-          "ai_log": "",
+          "ai_log": "사양·PRD 초안·계획 변경 반영을 맡김 / 지표·항소·가짜 로그인·운영자 모드·localStorage 직접 고름, 한도 3일→2주 / 예",
           "criteria": [
             "1쪽에 6칸(문제, 사용자, 목표 숫자, 핵심 흐름, 안 할 것, 시간 한도)",
             "문제에 근거 링크(docs/reverse.md 2절)",
@@ -317,13 +336,41 @@
             "안 할 것 3개 이상(까닭 포함) — 역설계 3절에서 뺀 기능 포함",
             "시간 한도(주 단위)",
             "콘텐츠 도메인 핵심 흐름(작성 → 피드·검색 → 반응·알림, 신고 → 통지 → 항소) 중 이번에 하는 것과 안 하는 것이 적힘"
-          ]
+          ],
+          "done_at": "2026-12-10"
+        },
+        {
+          "id": "js-j1j2",
+          "stage": "3 구현",
+          "title": "J1·J2 머리글 여닫기 (classList·이벤트·querySelectorAll·aria-expanded) — 힌트 방식",
+          "status": "todo",
+          "criteria_count": 3
         },
         {
           "id": "plan-data",
           "stage": "1 기획",
+          "title": "화면 상태 정리 — JSON 데이터 모양 + 상태 전이도 (DB·ERD 대신)",
+          "status": "doing",
+          "learned": true,
+          "spec_checked": false,
+          "hints": 0,
+          "attempts": 0,
+          "answer_seen": false,
+          "feedback": [],
+          "ai_log": "",
+          "criteria": [
+            "PRD 흐름 2개의 화면에 보이는 정보가 모두 어느 데이터(JSON 키 또는 localStorage 키)에서 오는지 표로 매핑됨",
+            "데이터 모양: 기사·댓글·신고·알림의 JSON 예시(키 이름·자료형), 하나를 콕 집는 id와 누구 것인지 적는 키(작성자) · 서로 가리키는 키(댓글 → 기사 id)",
+            "상태 전이도(mermaid): 댓글의 모든 상태 · 바뀌는 때 · 누가 바꾸나(작성자·신고자·운영자) · 되돌릴 수 없는 전이 표시",
+            "콘텐츠 도메인 데이터 모델 초안(posts·comments·reactions·reports·moderation_actions·notifications)에서 쓰는 것과 뺀 것(까닭)"
+          ]
+        },
+        {
+          "id": "js-j3j4",
+          "stage": "3 구현",
+          "title": "J3·J4 슬라이드 동작 — 히어로 정지/재생 + 한 영역 (2주 일정으로 줄임)",
           "status": "todo",
-          "criteria_count": 9
+          "criteria_count": 3
         },
         {
           "id": "design-flow",
@@ -338,64 +385,106 @@
           "criteria_count": 5
         },
         {
-          "id": "impl-setup",
+          "id": "js-j5-detail",
           "stage": "3 구현",
-          "status": "todo",
-          "criteria_count": 11
-        },
-        {
-          "id": "impl-db",
-          "stage": "3 구현",
-          "status": "todo",
-          "criteria_count": 6
-        },
-        {
-          "id": "impl-auth",
-          "stage": "3 구현",
-          "status": "todo",
-          "criteria_count": 6
-        },
-        {
-          "id": "impl-flow",
-          "stage": "3 구현",
-          "status": "todo",
-          "criteria_count": 8
-        },
-        {
-          "id": "content-report",
-          "stage": "3 구현",
+          "title": "J5 여행기사 상세 화면 + 댓글을 JSON 데이터로 그리기 (fetch·배열·템플릿 문자열)",
           "status": "todo",
           "criteria_count": 4
         },
         {
-          "id": "content-notify",
+          "id": "flow-like",
           "stage": "3 구현",
+          "title": "흐름 1 좋아요 — localStorage로 유지",
           "status": "todo",
           "criteria_count": 4
         },
         {
-          "id": "deploy-first",
-          "stage": "4 배포",
-          "status": "todo",
-          "criteria_count": 6
-        },
-        {
-          "id": "ops-users",
-          "stage": "5 운영",
+          "id": "flow-report",
+          "stage": "3 구현",
+          "title": "흐름 2 신고 → 삭제 → 알림 — 상태 전이도 화살표로만 바뀜",
           "status": "todo",
           "criteria_count": 5
         },
         {
-          "id": "ops-metric",
-          "stage": "5 운영",
+          "id": "design-test",
+          "stage": "2 디자인",
+          "title": "사용성 테스트 — 완성 화면으로 1명 (2주 일정으로 줄임)",
           "status": "todo",
-          "criteria_count": 1
+          "criteria_count": 4
+        },
+        {
+          "id": "js-j7",
+          "stage": "3 구현",
+          "title": "J7 마무리 — 키보드만으로 써 보기·기본 점검",
+          "status": "todo",
+          "criteria_count": 3
+        },
+        {
+          "id": "deploy-first",
+          "stage": "4 배포",
+          "title": "정적 사이트 첫 배포 (GitHub Pages 등)",
+          "status": "todo",
+          "criteria_count": 4
         },
         {
           "id": "retro",
           "stage": "6 회고",
           "status": "todo",
           "criteria_count": 5
+        },
+        {
+          "id": "impl-setup",
+          "stage": "3 구현",
+          "status": "skipped",
+          "why": "원하지 않음 — UIUX 과정에 비해 과함 (npm 빌드·lint)"
+        },
+        {
+          "id": "impl-db",
+          "stage": "3 구현",
+          "status": "skipped",
+          "why": "원하지 않음 — 서버 없음"
+        },
+        {
+          "id": "impl-auth",
+          "stage": "3 구현",
+          "status": "skipped",
+          "why": "원하지 않음 — 로그인은 화면용 켜기/끄기로 대신"
+        },
+        {
+          "id": "impl-flow",
+          "stage": "3 구현",
+          "status": "skipped",
+          "why": "원하지 않음 — flow-like·flow-report(화면 JS)로 대신"
+        },
+        {
+          "id": "content-report",
+          "stage": "3 구현",
+          "status": "skipped",
+          "why": "원하지 않음 — 서버 신고 처리 대신 flow-report"
+        },
+        {
+          "id": "content-notify",
+          "stage": "3 구현",
+          "status": "skipped",
+          "why": "원하지 않음 — 알림 폭주 막기는 서버 필요"
+        },
+        {
+          "id": "ops-users",
+          "stage": "5 운영",
+          "status": "skipped",
+          "why": "원하지 않음"
+        },
+        {
+          "id": "ops-metric",
+          "stage": "5 운영",
+          "status": "skipped",
+          "why": "원하지 않음"
+        },
+        {
+          "id": "js-j6",
+          "stage": "3 구현",
+          "status": "skipped",
+          "why": "원하지 않음 — 2주 일정으로 맨 위로 버튼 뺌"
         }
       ],
       "flows": [
@@ -412,7 +501,18 @@
           "tested": false
         }
       ],
-      "tests": [],
+      "tests": [
+        {
+          "name": "content-report-appeal",
+          "passed": null,
+          "skipped": "원하지 않음 — 서버 없음, flow-report에서 화면 상태 전이로 대신 확인"
+        },
+        {
+          "name": "content-notify-flood",
+          "passed": null,
+          "skipped": "원하지 않음"
+        }
+      ],
       "deploys": {
         "preview": false,
         "production": null,
@@ -425,11 +525,77 @@
         "incidents": []
       },
       "dod": {
-        "done": 7,
-        "total": 89,
-        "skipped": []
+        "done": 14,
+        "total": 63,
+        "skipped": [
+          {
+            "item": "impl-setup",
+            "why": "원하지 않음"
+          },
+          {
+            "item": "impl-db",
+            "why": "원하지 않음"
+          },
+          {
+            "item": "impl-auth",
+            "why": "원하지 않음"
+          },
+          {
+            "item": "impl-flow",
+            "why": "원하지 않음"
+          },
+          {
+            "item": "content-report",
+            "why": "원하지 않음"
+          },
+          {
+            "item": "content-notify",
+            "why": "원하지 않음"
+          },
+          {
+            "item": "ops-users",
+            "why": "원하지 않음"
+          },
+          {
+            "item": "ops-metric",
+            "why": "원하지 않음"
+          },
+          {
+            "item": "js-j6",
+            "why": "원하지 않음"
+          }
+        ]
       },
-      "done_at": null
+      "done_at": null,
+      "schedule": {
+        "per_day": "4시간 = 기획·디자인 2시간 + JS 2시간",
+        "week1": {
+          "plan_design": [
+            "plan-scope",
+            "plan-data",
+            "design-flow",
+            "design-system"
+          ],
+          "js": [
+            "js-j1j2",
+            "js-j3j4"
+          ]
+        },
+        "week2": {
+          "js_and_build": [
+            "js-j5-detail",
+            "flow-like",
+            "flow-report",
+            "js-j7"
+          ],
+          "finish": [
+            "design-test",
+            "deploy-first",
+            "retro"
+          ]
+        },
+        "order": "2026-12-11부터 하루 순서: JS 2시간 먼저 → 기획·디자인 2시간 (학습자 결정)"
+      }
     }
   ],
   "reviews": [
