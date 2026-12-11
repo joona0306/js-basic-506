@@ -7,6 +7,7 @@ const languageLayer = languageWrap.querySelector(".language-layer");
 // 클릭 이벤트 리스너 추가
 languageBtn.addEventListener("click", () => {
  // 언어 선택 버튼을 클릭 할 때마다 is-open 클래스를 추가 또는 제거
+ languageWrap.classList.toggle("is-open");
  console.log("언어 선택 버튼 클릭");
 });
 
