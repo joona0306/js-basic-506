@@ -4,7 +4,7 @@ const languageBtn = languageWrap.querySelector("button");
 const languageLayer = languageWrap.querySelector(".language-layer");
 // console.log(languageLayer);
 
-// 클릭 이벤트 리스너 추가
+// 언어 선택 버튼 클릭 이벤트 리스너 추가
 languageBtn.addEventListener("click", () => {
  // 언어 선택 버튼을 클릭 할 때마다 is-open 클래스를 추가 또는 제거
  const isOpen = languageWrap.classList.toggle("is-open");
@@ -15,9 +15,9 @@ languageBtn.addEventListener("click", () => {
 });
 
 // 바깥을 누르면 닫기
-document.addEventListener("click", (event) => {
+document.addEventListener("click", (e) => {
  // 누른 곳이 언어 선택 상자 안이 아니면
- if (!languageWrap.contains(event.target)) {
+ if (!languageWrap.contains(e.target)) {
   languageWrap.classList.remove("is-open");
   languageBtn.setAttribute("aria-expanded", false);
  }
