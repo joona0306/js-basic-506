@@ -1,7 +1,7 @@
 {
   "version": 3,
   "started_at": "2026-11-25T09:16:00+09:00",
-  "updated_at": "2026-12-11T15:00:00+09:00",
+  "updated_at": "2026-12-11T17:00:00+09:00",
   "title": "대한민국 구석구석 클론",
   "kind": "clone",
   "start": "js",
@@ -60,7 +60,24 @@
         "F3"
       ],
       "status": "doing",
-      "pieces": []
+      "pieces": [
+        {
+          "name": "JS 연결·Console·console.log",
+          "status": "skipped"
+        },
+        {
+          "name": "변수 const·let",
+          "status": "skipped"
+        },
+        {
+          "name": "요소 찾기 querySelector (언어 버튼·언어 목록)",
+          "status": "done"
+        },
+        {
+          "name": "클릭 이벤트 addEventListener",
+          "status": "todo"
+        }
+      ]
     },
     {
       "name": "히어로 정지·재생",
@@ -135,18 +152,19 @@
     "가드레일 지표",
     "저장 값·계산 값",
     "서버가 최종 판정",
-    "script 연결·Console",
-    "console.log",
-    "const 변수"
+    "querySelector"
   ],
   "tutor_wrote": [
     "메인 영역 HTML 구조 (1부, 학습자 요청)",
-    "js/script.js·Swiper 설정 js/sw*.js·홍보 배너 정지·재생 코드 (강사가 넣어 두라고 한 것 — 배운 것으로 치지 않음)"
+    "js/script.js·Swiper 설정 js/sw*.js·홍보 배너 정지·재생 코드 (강사가 넣어 두라고 한 것 — 배운 것으로 치지 않음)",
+    "연습/js-02 뼈대(index.html·빈 main.js) — 조각 1 건너뛰어서 튜터가 채움"
   ],
   "skipped": [
     "J6 모바일 메뉴·맨 위로 버튼",
     "서버·DB·실제 로그인",
     "React·Next.js로 옮기기",
-    "배포"
+    "배포",
+    "4장 조각 1 JS 연결·console.log (2026-12-11, 학습자 선택 — 처음 쓸 때 짧게 설명)",
+    "4장 조각 2 변수 연습(연습/js-02) (2026-12-11, 학습자 선택)"
   ]
 }
