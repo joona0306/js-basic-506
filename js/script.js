@@ -1,8 +1,14 @@
 // 변수를 선언 하고 할당한다.
 const languageWrap = document.querySelector(".language-wrap");
-const langSelectBtn = languageWrap.querySelector("button");
+const languageBtn = languageWrap.querySelector("button");
 const languageLayer = languageWrap.querySelector(".language-layer");
-console.log(languageLayer);
+// console.log(languageLayer);
+
+// 클릭 이벤트 리스너 추가
+languageBtn.addEventListener("click", () => {
+ // 언어 선택 버튼을 클릭 할 때마다 is-open 클래스를 추가 또는 제거
+ console.log("언어 선택 버튼 클릭");
+});
 
 // 스터디 알림 모달
 // const modal = document.querySelector(".modal");

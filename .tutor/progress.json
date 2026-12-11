@@ -1,7 +1,7 @@
 {
   "version": 3,
   "started_at": "2026-11-25T09:16:00+09:00",
-  "updated_at": "2026-12-11T17:00:00+09:00",
+  "updated_at": "2026-12-11T17:20:00+09:00",
   "title": "대한민국 구석구석 클론",
   "kind": "clone",
   "start": "js",
@@ -75,6 +75,10 @@
         },
         {
           "name": "클릭 이벤트 addEventListener",
+          "status": "done"
+        },
+        {
+          "name": "classList로 is-open 붙였다 떼기 (언어 목록 열고 닫기)",
           "status": "todo"
         }
       ]
@@ -152,7 +156,9 @@
     "가드레일 지표",
     "저장 값·계산 값",
     "서버가 최종 판정",
-    "querySelector"
+    "querySelector",
+    "addEventListener·click 이벤트",
+    "화살표 함수(예약할 코드 묶음)"
   ],
   "tutor_wrote": [
     "메인 영역 HTML 구조 (1부, 학습자 요청)",
