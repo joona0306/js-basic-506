@@ -14,6 +14,15 @@ languageBtn.addEventListener("click", () => {
  languageBtn.setAttribute("aria-expanded", isOpen);
 });
 
+// 바깥을 누르면 닫기
+document.addEventListener("click", (event) => {
+ // 누른 곳이 언어 선택 상자 안이 아니면
+ if (!languageWrap.contains(event.target)) {
+  languageWrap.classList.remove("is-open");
+  languageBtn.setAttribute("aria-expanded", false);
+ }
+});
+
 // 스터디 알림 모달
 // const modal = document.querySelector(".modal");
 // const modalClose = document.querySelector(".modal-close");

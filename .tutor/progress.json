@@ -1,7 +1,7 @@
 {
   "version": 3,
   "started_at": "2026-11-25T09:16:00+09:00",
-  "updated_at": "2026-12-11T18:15:00+09:00",
+  "updated_at": "2026-12-11T18:45:00+09:00",
   "title": "대한민국 구석구석 클론",
   "kind": "clone",
   "start": "js",
@@ -87,6 +87,10 @@
         },
         {
           "name": "바깥 누르면 닫기 (이벤트 객체 · event.target)",
+          "status": "done"
+        },
+        {
+          "name": "F3 하위 메뉴 열고 닫기",
           "status": "todo"
         }
       ]
@@ -146,7 +150,7 @@
   ],
   "current": 4,
   "features": {
-    "done": 12,
+    "done": 13,
     "total": 24
   },
   "learned": [
@@ -170,12 +174,16 @@
     "classList(add·remove·toggle)",
     "Elements 탭",
     "aria-expanded",
-    "setAttribute·getAttribute"
+    "setAttribute·getAttribute",
+    "이벤트 객체·event.target",
+    "contains()",
+    "if 조건문"
   ],
   "tutor_wrote": [
     "메인 영역 HTML 구조 (1부, 학습자 요청)",
     "js/script.js·Swiper 설정 js/sw*.js·홍보 배너 정지·재생 코드 (강사가 넣어 두라고 한 것 — 배운 것으로 치지 않음)",
-    "연습/js-02 뼈대(index.html·빈 main.js) — 조각 1 건너뛰어서 튜터가 채움"
+    "연습/js-02 뼈대(index.html·빈 main.js) — 조각 1 건너뛰어서 튜터가 채움",
+    "F2 바깥 누르면 닫기 (js/script.js, 정답 보여 줘)"
   ],
   "skipped": [
     "J6 모바일 메뉴·맨 위로 버튼",
