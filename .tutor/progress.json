@@ -1,7 +1,7 @@
 {
   "version": 3,
   "started_at": "2026-11-25T09:16:00+09:00",
-  "updated_at": "2026-12-11T17:50:00+09:00",
+  "updated_at": "2026-12-11T18:15:00+09:00",
   "title": "대한민국 구석구석 클론",
   "kind": "clone",
   "start": "js",
@@ -82,7 +82,11 @@
           "status": "done"
         },
         {
-          "name": "바깥 누르면 닫기 · aria-expanded",
+          "name": "aria-expanded 바꾸기 (setAttribute · toggle 결과값)",
+          "status": "done"
+        },
+        {
+          "name": "바깥 누르면 닫기 (이벤트 객체 · event.target)",
           "status": "todo"
         }
       ]
@@ -164,7 +168,9 @@
     "addEventListener·click 이벤트",
     "화살표 함수(예약할 코드 묶음)",
     "classList(add·remove·toggle)",
-    "Elements 탭"
+    "Elements 탭",
+    "aria-expanded",
+    "setAttribute·getAttribute"
   ],
   "tutor_wrote": [
     "메인 영역 HTML 구조 (1부, 학습자 요청)",

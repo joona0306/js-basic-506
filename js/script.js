@@ -8,7 +8,16 @@ const languageLayer = languageWrap.querySelector(".language-layer");
 languageBtn.addEventListener("click", () => {
  // 언어 선택 버튼을 클릭 할 때마다 is-open 클래스를 추가 또는 제거
  languageWrap.classList.toggle("is-open");
- console.log("언어 선택 버튼 클릭");
+ //  console.log("언어 선택 버튼 클릭");
+
+ // 현재 상태를 반대로 변경
+ const isExpanded = languageBtn.getAttribute("aria-expanded") === "true";
+
+ // aria-expanded 상태 변경
+ languageBtn.setAttribute("aria-expanded", !isExpanded);
+
+ // 실제 콘텐츠 표시 여부 변경
+ languageLayer.hidden = isExpanded;
 });
 
 // 스터디 알림 모달
